@@ -16,7 +16,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Mood Based Video recommender</h1>
+      <h1>Mood Based song recommender</h1>
 
       <input
         placeholder="How is your mood today"
